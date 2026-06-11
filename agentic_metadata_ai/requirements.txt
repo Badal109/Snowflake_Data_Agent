@@ -1,0 +1,5 @@
+# Dependencies for agentic_metadata_ai
+# Add required packages here, for example:
+# openai
+# snowflake-connector-python
+# networkx
